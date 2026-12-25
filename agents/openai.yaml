@@ -1,0 +1,7 @@
+interface:
+  display_name: "prompt-create"
+  short_description: "优先匹配当前 AI Agent 已安装的 Skill，根据问题、需求和方案生成调用提示词"
+  default_prompt: "使用 $prompt-create 根据我提供的问题、需求或方案文件，推荐当前适用的 Skill，并生成点名版和自然语言版提示词。"
+
+policy:
+  allow_implicit_invocation: true
