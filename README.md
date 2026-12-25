@@ -1,6 +1,8 @@
 # prompt-create
 
-**把问题、需求或方案文件变成可以直接发给 AI Agent 的开发提示词。** 当前版本为 `V1.0.1`。
+**[直接下载 V1.0.1 ZIP 安装包](https://github.com/JadeYuCheng/Prompt-create-Skill/releases/download/V1.0.1/prompt-create-V1.0.1.zip)** · [查看 V1.0.1 Release 和中文版本说明](https://github.com/JadeYuCheng/Prompt-create-Skill/releases/tag/V1.0.1)
+
+**把问题、需求或方案文件变成可以直接发给 AI Agent 的开发提示词。**
 
 当你知道要解决什么问题，却不确定该调用哪个 Skill、第一句话怎么写时，把已有材料交给 `prompt-create`。它会优先从当前 Agent 可用的技能中选择，说明推荐理由，并写好本阶段的提示词。
 
